@@ -7,33 +7,6 @@
 - [Characters](/hellolux/In_Celebration_of_Violence_Wiki/wiki/Characters "Characters")
 - [农民](/hellolux/In_Celebration_of_Violence_Wiki/wiki/农民 "农民")
 
-##### Locations_地点
-
-##### Shrines&#40;神社&#41;
-
-##### Achievements&#40;成就&#41;
-
-##### 附魔
-- [Enchantments](/hellolux/In_Celebration_of_Violence_Wiki/wiki/Enchantments "Enchantments")
-- [火焰结晶](/hellolux/In_Celebration_of_Violence_Wiki/wiki/火焰结晶 "火焰结晶")
-- [冷冻魔法水晶](/hellolux/In_Celebration_of_Violence_Wiki/wiki/冷冻魔法水晶 "冷冻魔法水晶")
-- [闪电结晶](/hellolux/In_Celebration_of_Violence_Wiki/wiki/闪电结晶 "闪电结晶")
-- [肉丘](/hellolux/In_Celebration_of_Violence_Wiki/wiki/肉丘 "肉丘")
-- [虚无之境](/hellolux/In_Celebration_of_Violence_Wiki/wiki/虚无之境 "虚无之境")
-- [万千诅咒](/hellolux/In_Celebration_of_Violence_Wiki/wiki/万千诅咒 "万千诅咒")
-
-##### Bestiary&#40;动物寓言&#41;
-
-##### Weapans&#40;武器&#41;
-
-##### Equipment&#40;装备&#41;
-
-##### Mementos&#40;纪念品&#41;
-
-##### Spells&#40;技能&#41;
-
-##### Items&#40;物品&#41;
-
 ##### 属性
 - [Stats](/hellolux/In_Celebration_of_Violence_Wiki/wiki/Stats "Stats")
 - [敏捷](/hellolux/In_Celebration_of_Violence_Wiki/wiki/敏捷 "敏捷")
@@ -50,6 +23,28 @@
 ##### 控制
 - [Controls](/hellolux/In_Celebration_of_Violence_Wiki/wiki/Controls "Controls")
 - [界面](/hellolux/In_Celebration_of_Violence_Wiki/wiki/界面 "界面")
+
+##### 附魔
+- [Enchantments](/hellolux/In_Celebration_of_Violence_Wiki/wiki/Enchantments "Enchantments")
+- [火焰结晶](/hellolux/In_Celebration_of_Violence_Wiki/wiki/火焰结晶 "火焰结晶")
+- [冷冻魔法水晶](/hellolux/In_Celebration_of_Violence_Wiki/wiki/冷冻魔法水晶 "冷冻魔法水晶")
+- [闪电结晶](/hellolux/In_Celebration_of_Violence_Wiki/wiki/闪电结晶 "闪电结晶")
+- [肉丘](/hellolux/In_Celebration_of_Violence_Wiki/wiki/肉丘 "肉丘")
+- [虚无之境](/hellolux/In_Celebration_of_Violence_Wiki/wiki/虚无之境 "虚无之境")
+- [万千诅咒](/hellolux/In_Celebration_of_Violence_Wiki/wiki/万千诅咒 "万千诅咒")
+
+##### 神社
+- [Shrines](/hellolux/In_Celebration_of_Violence_Wiki/wiki/Shrines "Shrines")
+- [争议之神](/hellolux/In_Celebration_of_Violence_Wiki/wiki/争议之神 "争议之神")
+- [残疾之神](/hellolux/In_Celebration_of_Violence_Wiki/wiki/残疾之神 "残疾之神")
+- [锁链之神](/hellolux/In_Celebration_of_Violence_Wiki/wiki/锁链之神 "锁链之神")
+- [虚无之神](/hellolux/In_Celebration_of_Violence_Wiki/wiki/虚无之神 "虚无之神")
+- [凛冬之主](/hellolux/In_Celebration_of_Violence_Wiki/wiki/凛冬之主 "凛冬之主")
+- [世界之树](/hellolux/In_Celebration_of_Violence_Wiki/wiki/世界之树 "世界之树")
+- [冠军之神](/hellolux/In_Celebration_of_Violence_Wiki/wiki/冠军之神 "冠军之神")
+- [死神](/hellolux/In_Celebration_of_Violence_Wiki/wiki/死神 "死神")
+- [生命女神](/hellolux/In_Celebration_of_Violence_Wiki/wiki/生命女神 "生命女神")
+- [千面战神](/hellolux/In_Celebration_of_Violence_Wiki/wiki/千面战神 "千面战神")
 
 
 ﹊﹊﹊﹊﹊﹊﹊﹊﹊﹊  
