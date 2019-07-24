@@ -46,6 +46,26 @@
 - [生命女神](/hellolux/In_Celebration_of_Violence_Wiki/wiki/生命女神 "生命女神")
 - [千面战神](/hellolux/In_Celebration_of_Violence_Wiki/wiki/千面战神 "千面战神")
 
+##### 副手武器
+- [Equipment](/hellolux/In_Celebration_of_Violence_Wiki/wiki/Equipment "Equipment")
+- [钢盾](/hellolux/In_Celebration_of_Violence_Wiki/wiki/钢盾 "钢盾")
+- [石盾](/hellolux/In_Celebration_of_Violence_Wiki/wiki/石盾 "石盾")
+- [塔盾](/hellolux/In_Celebration_of_Violence_Wiki/wiki/塔盾 "塔盾")
+- [大盾](/hellolux/In_Celebration_of_Violence_Wiki/wiki/大盾 "大盾")
+- [水晶盾](/hellolux/In_Celebration_of_Violence_Wiki/wiki/水晶盾 "水晶盾")
+- [镜子](/hellolux/In_Celebration_of_Violence_Wiki/wiki/镜子 "镜子")
+- [眼罩](/hellolux/In_Celebration_of_Violence_Wiki/wiki/眼罩 "眼罩")
+- [魔法眼镜](/hellolux/In_Celebration_of_Violence_Wiki/wiki/魔法眼镜 "魔法眼镜")
+- [寒冰王冠](/hellolux/In_Celebration_of_Violence_Wiki/wiki/寒冰王冠 "寒冰王冠")
+- [灯笼](/hellolux/In_Celebration_of_Violence_Wiki/wiki/灯笼 "灯笼")
+- [火把](/hellolux/In_Celebration_of_Violence_Wiki/wiki/火把 "火把")
+- [头骨灯笼](/hellolux/In_Celebration_of_Violence_Wiki/wiki/头骨灯笼 "头骨灯笼")
+- [力量腰带](/hellolux/In_Celebration_of_Violence_Wiki/wiki/力量腰带 "力量腰带")
+- [马蹄铁](/hellolux/In_Celebration_of_Violence_Wiki/wiki/马蹄铁 "马蹄铁")
+- [魔法箭袋](/hellolux/In_Celebration_of_Violence_Wiki/wiki/魔法箭袋 "魔法箭袋")
+- [剑鞘](/hellolux/In_Celebration_of_Violence_Wiki/wiki/剑鞘 "剑鞘")
+- [铁靴](/hellolux/In_Celebration_of_Violence_Wiki/wiki/铁靴 "铁靴")
+
 
 ﹊﹊﹊﹊﹊﹊﹊﹊﹊﹊  
 **This wiki is created by [[amWiki](https://amwiki.org)]**
