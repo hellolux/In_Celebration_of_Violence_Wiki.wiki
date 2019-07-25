@@ -66,6 +66,28 @@
 - [剑鞘](/hellolux/In_Celebration_of_Violence_Wiki/wiki/剑鞘 "剑鞘")
 - [铁靴](/hellolux/In_Celebration_of_Violence_Wiki/wiki/铁靴 "铁靴")
 
+##### 物品
+- [Items](/hellolux/In_Celebration_of_Violence_Wiki/wiki/Items "Items")
+- [生肉](/hellolux/In_Celebration_of_Violence_Wiki/wiki/生肉 "生肉")
+- [熟肉](/hellolux/In_Celebration_of_Violence_Wiki/wiki/熟肉 "熟肉")
+- [心脏](/hellolux/In_Celebration_of_Violence_Wiki/wiki/心脏 "心脏")
+- [波动](/hellolux/In_Celebration_of_Violence_Wiki/wiki/波动 "波动")
+- [护甲](/hellolux/In_Celebration_of_Violence_Wiki/wiki/护甲 "护甲")
+- [银钥匙](/hellolux/In_Celebration_of_Violence_Wiki/wiki/银钥匙 "银钥匙")
+- [黑钥匙](/hellolux/In_Celebration_of_Violence_Wiki/wiki/黑钥匙 "黑钥匙")
+- [遗失的纸张](/hellolux/In_Celebration_of_Violence_Wiki/wiki/遗失的纸张 "遗失的纸张")
+- [原理图](/hellolux/In_Celebration_of_Violence_Wiki/wiki/原理图 "原理图")
+- [藏宝图](/hellolux/In_Celebration_of_Violence_Wiki/wiki/藏宝图 "藏宝图")
+- [木头](/hellolux/In_Celebration_of_Violence_Wiki/wiki/木头 "木头")
+- [金属](/hellolux/In_Celebration_of_Violence_Wiki/wiki/金属 "金属")
+- [石头](/hellolux/In_Celebration_of_Violence_Wiki/wiki/石头 "石头")
+- [玻璃](/hellolux/In_Celebration_of_Violence_Wiki/wiki/玻璃 "玻璃")
+- [药水](/hellolux/In_Celebration_of_Violence_Wiki/wiki/药水 "药水")
+- [经验](/hellolux/In_Celebration_of_Violence_Wiki/wiki/经验 "经验")
+- [一大块经验](/hellolux/In_Celebration_of_Violence_Wiki/wiki/一大块经验 "一大块经验")
+- [一大块镜子碎片](/hellolux/In_Celebration_of_Violence_Wiki/wiki/一大块镜子碎片 "一大块镜子碎片")
+- [银币](/hellolux/In_Celebration_of_Violence_Wiki/wiki/银币 "银币")
+
 
 ﹊﹊﹊﹊﹊﹊﹊﹊﹊﹊  
 **This wiki is created by [[amWiki](https://amwiki.org)]**
