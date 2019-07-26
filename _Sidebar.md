@@ -88,6 +88,30 @@
 - [一大块镜子碎片](/hellolux/In_Celebration_of_Violence_Wiki/wiki/一大块镜子碎片 "一大块镜子碎片")
 - [银币](/hellolux/In_Celebration_of_Violence_Wiki/wiki/银币 "银币")
 
+##### 地点
+- [Locations](/hellolux/In_Celebration_of_Violence_Wiki/wiki/Locations "Locations")
+- [沙漠](/hellolux/In_Celebration_of_Violence_Wiki/wiki/沙漠 "沙漠")
+- [平原](/hellolux/In_Celebration_of_Violence_Wiki/wiki/平原 "平原")
+- [洞穴](/hellolux/In_Celebration_of_Violence_Wiki/wiki/洞穴 "洞穴")
+- [城镇](/hellolux/In_Celebration_of_Violence_Wiki/wiki/城镇 "城镇")
+- [森林](/hellolux/In_Celebration_of_Violence_Wiki/wiki/森林 "森林")
+- [湿地](/hellolux/In_Celebration_of_Violence_Wiki/wiki/湿地 "湿地")
+- [迷宫](/hellolux/In_Celebration_of_Violence_Wiki/wiki/迷宫 "迷宫")
+- [丛林迷宫](/hellolux/In_Celebration_of_Violence_Wiki/wiki/丛林迷宫 "丛林迷宫")
+- [下水道](/hellolux/In_Celebration_of_Violence_Wiki/wiki/下水道 "下水道")
+- [极地](/hellolux/In_Celebration_of_Violence_Wiki/wiki/极地 "极地")
+- [村庄](/hellolux/In_Celebration_of_Violence_Wiki/wiki/村庄 "村庄")
+- [墓地](/hellolux/In_Celebration_of_Violence_Wiki/wiki/墓地 "墓地")
+- [沼泽](/hellolux/In_Celebration_of_Violence_Wiki/wiki/沼泽 "沼泽")
+- [墓穴](/hellolux/In_Celebration_of_Violence_Wiki/wiki/墓穴 "墓穴")
+- [城堡](/hellolux/In_Celebration_of_Violence_Wiki/wiki/城堡 "城堡")
+- [监狱](/hellolux/In_Celebration_of_Violence_Wiki/wiki/监狱 "监狱")
+- [地窖](/hellolux/In_Celebration_of_Violence_Wiki/wiki/地窖 "地窖")
+- [岩穴](/hellolux/In_Celebration_of_Violence_Wiki/wiki/岩穴 "岩穴")
+- [地牢](/hellolux/In_Celebration_of_Violence_Wiki/wiki/地牢 "地牢")
+- [千面](/hellolux/In_Celebration_of_Violence_Wiki/wiki/千面 "千面")
+- [福音](/hellolux/In_Celebration_of_Violence_Wiki/wiki/福音 "福音")
+
 
 ﹊﹊﹊﹊﹊﹊﹊﹊﹊﹊  
 **This wiki is created by [[amWiki](https://amwiki.org)]**
